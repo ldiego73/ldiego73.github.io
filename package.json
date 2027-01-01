@@ -30,15 +30,15 @@
   "devDependencies": {
     "@astrojs/check": "^0.9.12",
     "@biomejs/biome": "^2.6.2",
-    "@fontsource/archivo-narrow": "^5.3.0",
-    "@fontsource/hanken-grotesk": "^5.3.0",
-    "@fontsource/jetbrains-mono": "^5.3.0",
-    "@fontsource/silkscreen": "^5.3.0",
+    "@fontsource/archivo-narrow": "^6.0.1",
+    "@fontsource/hanken-grotesk": "^6.0.1",
+    "@fontsource/jetbrains-mono": "^6.0.1",
+    "@fontsource/silkscreen": "^6.0.0",
     "@playwright/test": "^1.64.1",
     "@resvg/resvg-js": "^2.6.2",
     "@types/bun": "^1.4.3",
     "@types/three": "^0.186.0",
-    "satori": "0.35.0",
+    "satori": "0.35.2",
     "typescript": "^6.0.3",
     "vite": "8.3.2"
   }
